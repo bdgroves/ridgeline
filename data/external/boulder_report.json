@@ -1,15 +1,15 @@
 {
   "source": "https://maps.bouldercolorado.gov/arcgis/rest/services/fire/FireResponseTimesOpenData/MapServer/0",
-  "incidents": 767,
-  "located": 767,
-  "distinct_points": 233,
+  "incidents": 769,
+  "located": 769,
+  "distinct_points": 234,
   "by_category": {
-    "water": 175,
-    "mountain": 592
+    "water": 176,
+    "mountain": 593
   },
   "by_call_type": {
-    "Water Rescue": 157,
-    "Auto-Aid Tech Rescue": 433,
+    "Water Rescue": 158,
+    "Auto-Aid Tech Rescue": 434,
     "Rescue": 110,
     "Auto-Aid Rescue": 39,
     "Mutual Aid": 4,
@@ -21,8 +21,8 @@
     "Overdose and Psychiatric": 1
   },
   "by_nfirs": {
-    "Water Rescue": 93,
-    "Auto-Aid Tech Rescue": 314,
+    "Water Rescue": 94,
+    "Auto-Aid Tech Rescue": 315,
     "Rescue": 89,
     "Auto-Aid Rescue": 17,
     "Medical, no patient contact": 20,
@@ -56,6 +56,6 @@
   },
   "date_range": [
     "2015-01-10",
-    "2026-11-16"
+    "2026-11-29"
   ]
 }
