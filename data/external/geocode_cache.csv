@@ -2022,6 +2022,7 @@ SCOTTSDALE|10890 East VERBENA Lane,10890 East VERBENA Lane,address,33.639255,-11
 SCOTTSDALE|10908 East BETONY Drive,10908 East BETONY Drive,address,33.629859,-111.8444085,100.0,"10908 E BETONY DR, SCOTTSDALE, AZ, 85255",PointAddress,geocoder,2
 SCOTTSDALE|11114 East VERBENA Lane,11114 East VERBENA Lane,address,33.639849,-111.84066,100.0,"11114 E VERBENA LN, SCOTTSDALE, AZ, 85255",PointAddress,geocoder,2
 SCOTTSDALE|11130 East VERBENA Lane,11130 East VERBENA Lane,address,33.639858,-111.83994,100.0,"11130 E VERBENA LN, SCOTTSDALE, AZ, 85255",PointAddress,geocoder,2
+SCOTTSDALE|11134 East SAGUARO CANYON Trail,11134 East SAGUARO CANYON Trail,address,33.671394,-111.840129,100.0,"11134 E SAGUARO CANYON TRL, SCOTTSDALE, AZ, 85255",PointAddress,geocoder,5
 SCOTTSDALE|11154 East VERBENA Lane,11154 East VERBENA Lane,address,33.639057,-111.8398005,100.0,"11154 E VERBENA LN, SCOTTSDALE, AZ, 85255",PointAddress,geocoder,5
 SCOTTSDALE|11167 East SAGUARO CANYON Trail,11167 East SAGUARO CANYON Trail,address,33.67062,-111.839508,100.0,"11167 E SAGUARO CANYON TRL, SCOTTSDALE, AZ, 85255",PointAddress,geocoder,2
 SCOTTSDALE|11197 East SAGUARO CANYON Trail,11197 East SAGUARO CANYON Trail,address,33.666237,-111.8029815,100.0,"11197 E SAGUARO CANYON TRL, SCOTTSDALE, AZ, 85255",PointAddress,geocoder,2
@@ -2053,6 +2054,7 @@ SCOTTSDALE|20535 North SR 87 Highway,20535 North SR 87 Highway,address,,,,,,fail
 SCOTTSDALE|2114 East ACHIEVE Way,2114 East ACHIEVE Way,address,,,,,,failed,5
 SCOTTSDALE|23015 North 128TH Street,23015 North 128TH Street,address,33.686082,-111.7991835,100.0,"23015 N 128TH ST, SCOTTSDALE, AZ, 85255",PointAddress,geocoder,2
 SCOTTSDALE|2421 East NORTHERN Avenue,2421 East NORTHERN Avenue,address,33.561937612388,-112.029788797641,76.98,"2421 Northern Ave, 85028",StreetAddress,geocoder_street,2
+SCOTTSDALE|2537 West WHITE SPAR Road,2537 West WHITE SPAR Road,address,33.935676175594,-112.112965257037,78.18,"2537 W White Spar Rd, 85087",StreetAddress,geocoder_street,5
 SCOTTSDALE|26761 North 98TH Way,26761 North 98TH Way,address,33.727824,-111.8679075,100.0,"26761 N 98TH WAY, SCOTTSDALE, AZ, 85262",PointAddress,geocoder,2
 SCOTTSDALE|26802 North 102ND Way,26802 North 102ND Way,address,33.728373,-111.859758,100.0,"26802 N 102ND WAY, SCOTTSDALE, AZ, 85262",PointAddress,geocoder,2
 SCOTTSDALE|2701 East PIESTEWA PEAK Drive,2701 East PIESTEWA PEAK Drive,preserve_centroid,33.5307,-112.0197,,,,preserve:Piestewa Peak,2
@@ -2068,6 +2070,7 @@ SCOTTSDALE|35425 North 32ND Drive,35425 North 32ND Drive,address,,,,,,failed,5
 SCOTTSDALE|37500 North SCHOOL HOUSE Road,37500 North SCHOOL HOUSE Road,address,33.824767406285,-111.943873526116,80.54,"37500 N School House Rd, 85331",StreetAddress,geocoder,2
 SCOTTSDALE|37999 North TONALITE Drive,37999 North TONALITE Drive,address,,,,,,failed,5
 SCOTTSDALE|38851 North 48TH Street,38851 North 48TH Street,address,,,,,,failed,5
+SCOTTSDALE|40590 North 50TH Street,40590 North 50TH Street,address,33.854118097715,-111.973677592622,77.5,"40590 N 50th St, 85331",StreetAddress,geocoder_street,5
 SCOTTSDALE|43001 North SPUR CROSS Road,43001 North SPUR CROSS Road,address,33.873142070969,-111.960514477961,79.43,"43001 N Spur Cross Rd, 85331",StreetAddress,geocoder_street,2
 SCOTTSDALE|43376 North NEW RIVER Road,43376 North NEW RIVER Road,address,33.876894377838,-112.069180458078,78.82,"43376 N New River Rd, 85087",StreetAddress,geocoder_street,2
 SCOTTSDALE|4355 East IRMA Lane,4355 East IRMA Lane,address,,,,,,failed,5
@@ -2108,6 +2111,7 @@ SCOTTSDALE|E BELL RD / North 104TH Street,E BELL RD & North 104TH Street,interse
 SCOTTSDALE|E BELMONT AV / North 22ND Street,E BELMONT AVE & North 22ND Street,intersection,33.549408,-112.033323,96.84,"E Belmont Ave & N 22nd St, 85020",StreetInt,geocoder,2
 SCOTTSDALE|E CHAPARRAL RD / East ARIZONA CANAL Road,E CHAPARRAL RD & East ARIZONA CANAL Road,intersection,,,,,,failed,5
 SCOTTSDALE|E CINDER CONE TL / North ALMA SCHOOL Parkway,E CINDER CONE TL & North ALMA SCHOOL Parkway,intersection,33.754005,-111.844125,84.31,"E Cinder Cone Tr & N Alma School Pkwy, 85262",StreetInt,geocoder,2
+SCOTTSDALE|E CLOUD RD / North CENTRAL Avenue,E CLOUD RD & North CENTRAL Avenue,intersection,33.813612,-112.0741425,96.84,"E Cloud Rd & N Central Ave, 85086",StreetInt,geocoder,5
 SCOTTSDALE|E CORAL GABLES DR / North 12TH Street,E CORAL GABLES DR & North 12TH Street,intersection,33.6258,-112.056786,97.07,"E Coral Gables Dr & N 12th St, 85022",StreetInt,geocoder,2
 SCOTTSDALE|E DEER VALLEY RD / North 16TH Street,E DEER VALLEY RD & North 16TH Street,intersection,33.687846,-112.048479,97.0,"E Deer Valley Rd & N 16th St, 85024",StreetInt,geocoder,2
 SCOTTSDALE|E DESERT JEWEL DR / North ARROYO Drive,E DESERT JEWEL DR & North ARROYO Drive,intersection,33.553566,-111.9701745,97.14,"E Desert Jewel Dr & N Arroyo Dr, 85253",StreetInt,geocoder,2
@@ -2149,6 +2153,7 @@ SCOTTSDALE|E STAGECOACH PS / North LEGEND TRAIL Parkway,E STAGECOACH PS & North 
 SCOTTSDALE|E STANFORD DR / North 40TH Street,E STANFORD DR & North 40TH Street,intersection,33.51726,-111.995235,95.84,"E Stanford Dr & N 40th St, 85018",StreetInt,geocoder,2
 SCOTTSDALE|E SURREY DR / North CAVE CREEK Road,E SURREY DR & North CAVE CREEK Road,intersection,33.820938,-111.954384,96.92,"E Surrey Dr & N Cave Creek Rd, 85331",StreetInt,geocoder,2
 SCOTTSDALE|E TERRAVITA WY / North 71ST Street,E TERRAVITA WY & North 71ST Street,intersection,33.791958,-111.9276585,96.92,"E Terravita Wy & N 71st St, 85266",StreetInt,geocoder,5
+SCOTTSDALE|E TERRAVITA WY / North SCOTTSDALE Road,E TERRAVITA WY & North SCOTTSDALE Road,intersection,33.79203,-111.92589,95.69,"Terravita Wy & N Scottsdale Rd, 85266",StreetInt,geocoder,5
 SCOTTSDALE|E TROON NORTH DR / North 93RD Street,E TROON NORTH DR & North 93RD Street,intersection,33.748524,-111.878505,97.0,"E Troon North Dr & N 93rd St, 85262",StreetInt,geocoder,2
 SCOTTSDALE|E VERBENA LN / North 111TH Street,E VERBENA LN & North 111TH Street,intersection,33.639588,-111.841227,96.84,"E Verbena Ln & N 111th St, 85255",StreetInt,geocoder,2
 SCOTTSDALE|E VIA DE VENTURA / East VIA COSTA,E VIA DE VENTURA & East VIA COSTA,intersection,,,95.2,"N Via De Ventura & E Via Costa, 85258",StreetInt,failed,5
@@ -2169,10 +2174,12 @@ SCOTTSDALE|N SCOTTSDALE RD / East CAMELBACK Road,N SCOTTSDALE RD & East CAMELBAC
 SCOTTSDALE|N SCOTTSDALE RD / East GRAYHAWK Drive,N SCOTTSDALE RD & East GRAYHAWK Drive,intersection,33.676938,-111.9254085,97.14,"N Scottsdale Rd & E Grayhawk Dr, 85054",StreetInt,geocoder,2
 SCOTTSDALE|N SCOTTSDALE RD / East JOMAX Road,N SCOTTSDALE RD & East JOMAX Road,intersection,33.72669,-111.9256245,96.84,"N Scottsdale Rd & E Jomax Rd, 85266",StreetInt,geocoder,2
 SCOTTSDALE|N SCOTTSDALE RD / East RIO SALADO Parkway,N SCOTTSDALE RD & East RIO SALADO Parkway,intersection,33.428844,-111.926277,97.33,"N Scottsdale Rd & E Rio Salado Pkwy, 85281",StreetInt,geocoder,2
+SCOTTSDALE|N WESTBROOK PW / West KERRY Lane,N WESTBROOK PKWY & West KERRY Lane,intersection,33.660315,-112.261707,96.92,"N Westbrook Pkwy & W Kerry Ln, 85382",StreetInt,geocoder,5
 SCOTTSDALE|Unverified locatio,Unverified locatio,address,,,,,,failed,5
 SCOTTSDALE|W ARIZONA CANAL / North 40TH Street,W ARIZONA CANAL & North 40TH Street,intersection,33.510348,-111.995316,76.78,"Arizona Csr & N 40th St, 85018",StreetInt,geocoder_street,2
 SCOTTSDALE|W HAPPY VALLEY RD / North 184TH Avenue,W HAPPY VALLEY RD & North 184TH Avenue,intersection,,,75.12,"E Happy Valley Rd & N Scottsdale Rd, 85255",StreetInt,failed,5
 SCOTTSDALE|W IRVINE RD / North 19TH Avenue,W IRVINE RD & North 19TH Avenue,intersection,33.83541,-112.100139,96.67,"W Irvine Rd & N 19th Ave, 85086",StreetInt,geocoder,5
+SCOTTSDALE|W JOMAX RD / North 143RD Avenue,W JOMAX RD & North 143RD Avenue,intersection,33.724809,-112.368546,96.67,"W Jomax Rd & N 143rd Ave, 85387",StreetInt,geocoder,5
 SCOTTSDALE|W JOMAX RD / North DYSART Road,W JOMAX RD & North DYSART Road,intersection,33.724863,-112.34295,96.57,"W Jomax Rd & N Dysart Rd, 85387",StreetInt,geocoder,2
 SCOTTSDALE|W RUNNING DEER TL / North 60TH Lane,W RUNNING DEER TL & North 60TH Lane,intersection,33.738588,-112.189968,81.28,"W Running Deer Tr & N 60th Ln, 85083",StreetInt,geocoder,2
 SCOTTSDALE|W SHANGRI LA RD / North 15TH Avenue,W SHANGRI LA RD & North 15TH Avenue,intersection,33.587091,-112.091184,96.92,"W Shangri La Rd & N 15th Ave, 85029",StreetInt,geocoder,2

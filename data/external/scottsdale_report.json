@@ -1,44 +1,44 @@
 {
   "source": "https://maps.scottsdaleaz.gov/arcgis/rest/services/OpenData_Tabular/MapServer/20",
-  "incidents": 556,
-  "located": 493,
+  "incidents": 562,
+  "located": 499,
   "by_category": {
     "mountain": 425,
-    "water": 61,
+    "water": 67,
     "search": 70
   },
   "by_type_group": {
     "MTNRES": 425,
-    "WATER": 46,
-    "ALOC": 3,
+    "WATER": 52,
+    "ASSPD": 1,
+    "BACK": 1,
     "FALLA": 3,
-    "CKWELF": 2,
+    "HEAT": 4,
+    "BITE": 2,
+    "OFFRDR": 1,
+    "SERV": 2,
+    "CKWELF": 3,
+    "ALOC": 3,
     "FALL": 3,
     "INJA": 1,
-    "UNKM": 1,
     "UNC": 1,
-    "BITE": 2,
+    "UNKM": 1,
     "DB": 2,
     "CODE": 1,
-    "HEAT": 4,
     "DR": 1,
     "INJ": 1,
     "NOSEND": 1,
     "DIAB": 1,
-    "ASSPD": 1,
-    "BACK": 1,
-    "SERV": 3,
-    "OFFRDR": 1,
     "": 52
   },
   "by_method": {
-    "geocoder": 340,
-    "geocoder_street": 83,
+    "geocoder": 346,
     "failed": 63,
-    "preserve_centroid": 70
+    "preserve_centroid": 69,
+    "geocoder_street": 84
   },
   "date_range": [
     "2022-12-18",
-    "2026-11-28"
+    "2026-12-02"
   ]
 }
